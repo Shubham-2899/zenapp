@@ -1,1 +1,1 @@
-# zenapp-backend
+# zenapp
